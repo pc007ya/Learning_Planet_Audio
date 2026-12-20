@@ -1,0 +1,150 @@
+{
+  "title": "K3 English optional worksheet - en-US prerecorded synthetic prompts and three answer clips",
+  "version": "20261220-k3-worksheet-v10",
+  "recordings": {
+    "v056c9037396440.mp3": {
+      "sha256": "576191c22e985e38e27080d8f1d79019ed9075114dc56c8a97ad550ea1f99c9c",
+      "bytes": 16424,
+      "seconds": 7.995,
+      "text": "Elle and Max make a paper train. Dad takes one photo of both children. Dad takes a photo of blank."
+    },
+    "v0ff96c233a750a.mp3": {
+      "sha256": "2ba62b6d6ea364964c65e2ad7f4c2033e6a044c40af72fdc434b5a287d8230d1",
+      "bytes": 14624,
+      "seconds": 7.12,
+      "text": "Leo is Ava’s brother. Ava hands the toy boat to Leo. Ava gives blank the boat."
+    },
+    "v1071d8b96ea91a.mp3": {
+      "sha256": "e3705e3677aa4dc8ee0361a5787b537cf0b5e1212b6b8feeebbd805dac5bafe3",
+      "bytes": 12248,
+      "seconds": 5.92,
+      "text": "Mia asks Dad for help with the kite. Mia says to Dad, “Please help blank.”"
+    },
+    "v199d2f478a6aa2.mp3": {
+      "sha256": "54fefb419e4afe904483463bbf23a2e64e211be969c2702fca55eed1667591e6",
+      "bytes": 11312,
+      "seconds": 5.47,
+      "text": "The red kite belongs to Mia. Mia says, “This is blank red kite.”"
+    },
+    "v4629f210ac48ab.mp3": {
+      "sha256": "43769a419a7e56be890031d8596b20ada82490d34589f0985529225af1df3c61",
+      "bytes": 15704,
+      "seconds": 7.645,
+      "text": "Nina is Ben’s sister. A green hat belongs to Nina. Ben says, “That is blank green hat.”"
+    },
+    "v5110b40c760957.mp3": {
+      "sha256": "5958a1c8885478f1346a0f84c3531c78d1628bfc3462b8285dac5119cbb15746",
+      "bytes": 10016,
+      "seconds": 4.795,
+      "text": "Mia points to herself and says, “blank am ready to fly a kite.”"
+    },
+    "v5937f48cc3de71.mp3": {
+      "sha256": "e9eddc576e92663407e14da798f22df02d62460c51cb60db86316bb7ddf95291",
+      "bytes": 13616,
+      "seconds": 6.62,
+      "text": "Elle and Max are at a table. Elle and Max make a paper train. blank put it on the table."
+    },
+    "v5cff86c752e1d8.mp3": {
+      "sha256": "78ef7c17edc03983ec29e536d895cf267cba378e267bec2ca188a155ed206ca1",
+      "bytes": 8936,
+      "seconds": 4.27,
+      "text": "The cap belongs to the boy. It is blank cap."
+    },
+    "v617cd3ecd61320.mp3": {
+      "sha256": "e4ededc9f71e2cd91a183282954aa6bc55da0f4cf9768727ea91f770ccfe82b3",
+      "bytes": 14120,
+      "seconds": 6.87,
+      "text": "Ari speaks directly to Bo about what Bo can do. Ari says, “blank can play the drum, Bo.”"
+    },
+    "v73487545055a69.mp3": {
+      "sha256": "6c69cd1e5171fbd548992b17c3f16e238f21e05fa585e0db2e3726b0b71b60f0",
+      "bytes": 14696,
+      "seconds": 7.145,
+      "text": "The bird picture belongs to Luz and Kai. Luz shows it to Dad and says, “This is blank picture.”"
+    },
+    "v7567db7adad790.mp3": {
+      "sha256": "6df72487892a47b8213b170bfe8c457655ea11623494e86ac37cee9a67291b68",
+      "bytes": 14120,
+      "seconds": 6.87,
+      "text": "Luz and Kai finish a bird picture together. Luz tells Dad, “blank made this picture together.”"
+    },
+    "v8814ba5020ba4f.mp3": {
+      "sha256": "c8a6ae5ead15bba3fb40a4246b5fbbb81edde85e3d3b58f6674e31c30f3febe9",
+      "bytes": 5408,
+      "seconds": 2.495,
+      "text": "I blank my bike to the park."
+    },
+    "v8852c0ac1ac5b3.mp3": {
+      "sha256": "f90d83c33ad8ec11f015c78c5187c8ad1c946d98ff033fb906e01571d17a9d3d",
+      "bytes": 12824,
+      "seconds": 6.22,
+      "text": "The paper train belongs to Elle and Max. Dad says, “It is blank paper train.”"
+    },
+    "v97beb2637b7d80.mp3": {
+      "sha256": "0f7c22ef2916b4414542be5782dfcec0ca21ea835f17a0a2341bed25efcf7de0",
+      "bytes": 13760,
+      "seconds": 6.695,
+      "text": "Leo is Ava’s brother. Leo puts a toy boat in the water. blank wants to see it float."
+    },
+    "v9fedd44d6926fb.mp3": {
+      "sha256": "4699f558b755d62b8995bb0584e150a3a8ea34958b8bde5553360220db4270ed",
+      "bytes": 17072,
+      "seconds": 8.32,
+      "text": "Luz and Kai make a bird picture. The teacher helps both children. Luz says to Dad, “The teacher helped blank.”"
+    },
+    "va6556e4852e263.mp3": {
+      "sha256": "819287fac3ac3349925db201aacdafca57e3d0c1be371671d4c91db642edb2da",
+      "bytes": 2672,
+      "seconds": 1.145,
+      "text": "our"
+    },
+    "va87cc64388c196.mp3": {
+      "sha256": "9ab59b7311c6d4d1bc3710145a4b49ae071510ab7dc74d87197ca158cc9a93cf",
+      "bytes": 13328,
+      "seconds": 6.47,
+      "text": "Ari offers to help Bo carry a drum. Ari says to Bo, “I can help blank carry it.”"
+    },
+    "vb868bbbe568a2d.mp3": {
+      "sha256": "a5f31bf8c0b0601186327f0fa3a06e4af1a3add2193007c2703c3a5b674d6445",
+      "bytes": 13472,
+      "seconds": 6.52,
+      "text": "Nina is Ben’s sister. Ben sees Nina by the gate. Ben waves to blank."
+    },
+    "vc4b02a67b1a154.mp3": {
+      "sha256": "f7f48552272bd815addccb4bd49c5bf5423ee9da70139a0caeedda4f50939f2a",
+      "bytes": 13976,
+      "seconds": 6.795,
+      "text": "The blue drum belongs to Bo. Ari hands it to Bo and says, “This is blank drum, Bo.”"
+    },
+    "vc9a8dc336964db.mp3": {
+      "sha256": "5bceaffc91b917296abdfd94e435e4578b3426214e1d2ff352335fe121997acb",
+      "bytes": 2672,
+      "seconds": 1.12,
+      "text": "them"
+    },
+    "ve447b3b6e03d86.mp3": {
+      "sha256": "8ee62c2f8d67dd8c68b518441fa416fc1606b410b47e9c18e6e6462f40ae6083",
+      "bytes": 9152,
+      "seconds": 4.37,
+      "text": "The bag belongs to the girl. It is blank bag."
+    },
+    "vf2244075e441d2.mp3": {
+      "sha256": "9dcc76d07e21e12654a143a2327c2bff76cbba2a6c9d0b8104906e0a8b655e2f",
+      "bytes": 15272,
+      "seconds": 7.42,
+      "text": "Leo is Ava’s brother. The toy boat belongs to Leo. Ava says, “That is blank boat.”"
+    },
+    "vf8e75d2a1ec052.mp3": {
+      "sha256": "06cdef9f82a6ad014c6680bc3600e707c78626e83b47fc62e32fd55886ca19cd",
+      "bytes": 12680,
+      "seconds": 6.145,
+      "text": "Nina is Ben’s sister. Nina puts on a green hat. blank walks to the garden."
+    },
+    "vfd963e4fd45949.mp3": {
+      "sha256": "7589cf9be66d3c390ac706f18ce977cfc226bf4ff3e112829b8b39236ee50de6",
+      "bytes": 2456,
+      "seconds": 1.02,
+      "text": "their"
+    }
+  }
+}
